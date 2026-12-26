@@ -30,14 +30,14 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées                                                         | Difficulté rencontrée                                                                                                                                         | Solution trouvée                                                                                      |
-| :---- | :----- | :------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------- |
-| 19:30 | 1      | Squelette liste.html complété, 4 équipements saisis, validateur W3C passé | Comprendre la signification, le rôle et l'utilité des différentes balises et attributs HTML, ainsi que leur utilisation dans la structuration d'une page web. | Comprendre le rôle de chaque balise et de savoir comment les utiliser correctement dans le code HTML. |
-|       | 2      |                                                                           |                                                                                                                                                               |                                                                                                       |
-|       | 3      |                                                                           |                                                                                                                                                               |                                                                                                       |
-|       | 4      |                                                                           |                                                                                                                                                               |                                                                                                       |
-|       | 5      |                                                                           |                                                                                                                                                               |                                                                                                       |
-|       | 6      |                                                                           |                                                                                                                                                               |                                                                                                       |
+| Heure | Partie | Actions réalisées                                                                                      | Difficulté rencontrée                                                                                                                                         | Solution trouvée                                                                                      |
+| :---- | :----- | :----------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------- |
+| 19:30 | 1      | Squelette liste.html complété, 3 équipements saisis                                                    | Comprendre la signification, le rôle et l'utilité des différentes balises et attributs HTML, ainsi que leur utilisation dans la structuration d'une page web. | Comprendre le rôle de chaque balise et de savoir comment les utiliser correctement dans le code HTML. |
+| 23:03 | 2      | Création et complétion de formulaire.html avec les champs nom, e-mail, équipement, dates et remarques. |
+|       | 3      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
+|       | 4      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
+|       | 5      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
+|       | 6      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
 
 ### Questions posées par le TP
 
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : `id` est l'identification unique d'un champ qui le distingue des autres et `name` est nom de la donnée qui sera envoyée au serveur lorsque le formulaire est soumis. C'est `name` qui servira à PHP.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
