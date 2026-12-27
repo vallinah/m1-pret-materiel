@@ -5,7 +5,7 @@
 | **Numéro ETU**           | ETU002380                                    |
 | **Nom et prénom**        | ANDRIAMASINORO Otisoa Vallinah               |
 | **Date**                 | 26/12/26                                     |
-| **Durée réelle**         |                                              |
+| **Durée réelle**         | 2 heures                                     |
 | **Dépôt public**         | https://github.com/vallinah/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`     |
 | **Dernier commit**       |                                              |
@@ -91,8 +91,8 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5\. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
+- **Défi choisi** (A, B, C ou D) : A
+- **Démarche suivie** : recherche sur documentation bootstrap puis assistée par IA
 - **Résultat** (captures dans `journal/seance-01/captures/`) :
 - **Limites constatées** :
 
