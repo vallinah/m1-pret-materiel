@@ -33,9 +33,9 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées                                                                                      | Difficulté rencontrée                                                                                                                                         | Solution trouvée                                                                                      |
 | :---- | :----- | :----------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------- |
 | 19:30 | 1      | Squelette liste.html complété, 3 équipements saisis                                                    | Comprendre la signification, le rôle et l'utilité des différentes balises et attributs HTML, ainsi que leur utilisation dans la structuration d'une page web. | Comprendre le rôle de chaque balise et de savoir comment les utiliser correctement dans le code HTML. |
-| 23:03 | 2      | Création et complétion de formulaire.html avec les champs nom, e-mail, équipement, dates et remarques. |
-|       | 3      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
-|       | 4      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
+| 20:03 | 2      | Création et complétion de formulaire.html avec les champs nom, e-mail, équipement, dates et remarques. |
+| 20:20 | 3      | Intégration de bootstrap                                                                               |                                                                                                                                                               |                                                                                                       |
+| 20:40 | 4      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
 |       | 5      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
 |       | 6      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
 
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : La navigation est repliée à 768 px et à 360 px. La classe navbar-expand-lg commande ce comportement.
 
 ---
 
@@ -61,25 +61,13 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
+- **Partie / niveau** : Partie 3 – Niveau 2, semi-guidé : habiller le tableau avec Bootstrap.
+- **Essai seul avant le prompt** (durée, résultat) : J'ai essayé d'ajouter les couleurs aux états du tableau en utilisant les classes Bootstrap comme bg-primary, text-bg-success et text-bg-danger. Cependant, je n'arrivais pas à obtenir correctement les pastilles de couleur. (5 minutes)
+- **Prompt envoyé** : Comment ajouter des couleurs aux états (vert, orange, rouge) avec Bootstrap, sous forme de pastilles
+- **Réponse retenue** (résumé) : j'ai appris qu'il fallait utiliser la balise `span` avec la classe badge et les classes de couleur Bootstrap
 - **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
-
-### Échange n° 2
-
-- **Partie / niveau** :
-- **Essai seul avant le prompt** :
-- **Prompt envoyé** :
-- **Réponse retenue** :
-- **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** :
-
-_(Dupliquez le bloc autant de fois que nécessaire.)_
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : Test dans le navigateur
+- **Apprentissage** (une phrase, avec vos mots) : j'ai compris que la classe badge permet de créer des petites pastilles et que text-bg-success, text-bg-warning et text-bg-danger permettent de leur donner des couleurs différentes.
 
 ---
 
