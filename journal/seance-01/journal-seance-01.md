@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 | 20:20 | 3      | Intégration de bootstrap                                                                               |                                                                                                                                                               |                                                                                                       |
 | 20:40 | 4      | Test responsive                                                                                        |                                                                                                                                                               |                                                                                                       |
 | 20:58 | 5      | Construction de détail.html                                                                            |                                                                                                                                                               |                                                                                                       |
-|       | 6      |                                                                                                        |                                                                                                                                                               |                                                                                                       |
+| 21:29 | 6      | Activation de mode sombre                                                                              |                                                                                                                                                               |                                                                                                       |
 
 ### Questions posées par le TP
 
@@ -68,6 +68,16 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Réponse rejetée ou modifiée**, avec la raison :
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) : Test dans le navigateur
 - **Apprentissage** (une phrase, avec vos mots) : j'ai compris que la classe badge permet de créer des petites pastilles et que text-bg-success, text-bg-warning et text-bg-danger permettent de leur donner des couleurs différentes.
+
+### Échange n° 2
+
+- **Partie / niveau** : Partie 6 – Niveau 3, défi A : Thème sombre (25 min).
+- **Essai seul avant le prompt** : J'ai essayé de comprendre comment activer le mode sombre avec Bootstrap 5.3.3 en utilisant data-bs-theme="dark", mais je ne savais pas comment créer un bouton permettant de passer du mode clair au mode sombre.
+- **Prompt envoyé** : Comment activer data-bs-theme="dark" avec un bouton de bascule en JavaScript d'une dizaine de lignes avec Bootstrap 5.3.3 ?
+- **Réponse retenue** : J'ai retenu l'utilisation de addEventListener("click", ...) pour écouter les clics sur le bouton. Lorsqu'on clique dessus, JavaScript vérifie le thème actuel avec getAttribute("data-bs-theme"), puis change le thème entre dark et light avec setAttribute(). Le texte du bouton change également selon le thème activé.
+- **Réponse rejetée ou modifiée** :
+- **Vérification effectuée** : Test dans le navigateur
+- **Apprentissage** : 'ai appris que Bootstrap 5.3 possède un système de thèmes intégré grâce à data-bs-theme et que JavaScript permet de changer facilement de thème avec un événement au clic.
 
 ---
 
@@ -100,36 +110,47 @@ Pour le défi C (Tailwind), complétez la comparaison :
 ## 6\. Auto-évaluation finale (sans IA, de mémoire)
 
 **1\. Quatre balises sémantiques de structure et leur rôle**
+`header` : représente l'en-tête de la page.
+`nav` : contient les liens de navigation.
+`main` : contient le contenu principal de la page.
+`footer` : représente le pied de page.
 
 **2\. Pourquoi associer `label` et champ avec `for` et `id` ?**
+Pour que lorsqu'on clique sur le label, le curseur se place automatiquement dans le champ correspondant.
 
 **3\. Effet de `col-md-6` à 500 px, puis à 900 px**
+À 500 px : le champ occupe toute la largeur.
+À 900 px : le champ occupe la moitié de la largeur.
 
 **4\. Différence entre `container` et `container-fluid`**
+container : crée un conteneur centré avec une largeur qui dépend de la taille de l'écran.
+container-fluid : occupe toute la largeur disponible de l'écran.
 
 **5\. Priorité entre `style.css` et Bootstrap pour une même propriété**
+Si les deux fichiers définissent la même propriété, c'est la dernière règle chargée qui prend la priorité.
 
 **6\. Intérêt et coût d'un framework CSS**
+L'intérêt est de faciliter et d'accélérer la création d'un site responsive. Le coût est qu'il faut apprendre ses classes.
 
 ---
 
 ## 7\. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
+- **Une notion maintenant claire** : Je comprends mieux comment utiliser les classes Bootstrap pour organiser une page, styliser un tableau, mettre des pastilles de couleur et rendre un formulaire responsive.
+- **Une notion encore floue** : Je dois encore mieux comprendre certaines classes Bootstrap, notamment leur utilisation et leurs différences ainsi que les seuils responsive de Bootstrap
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : addEventListener("click", function() {...}) dans le fichier HTML de la page : je comprends son utilisation, mais je dois encore approfondir le fonctionnement des événements JavaScript.
+- **Part du travail assistée par l'IA** (estimation en %) : 25 %.
 - **Question à poser en début de séance 2** :
 
 ### Niveau perçu après la séance
 
 | Compétence                        | 1   | 2   | 3   | 4   |
 | :-------------------------------- | :-- | :-- | :-- | :-- |
-| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☐   |
-| Formulaire HTML                   | ☐   | ☐   | ☐   | ☐   |
-| CSS (sélecteurs, boîte, priorité) | ☐   | ☐   | ☐   | ☐   |
-| Grille Bootstrap                  | ☐   | ☐   | ☐   | ☐   |
-| Tests responsive                  | ☐   | ☐   | ☐   | ☐   |
+| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☒   |
+| Formulaire HTML                   | ☐   | ☐   | ☐   | ☒   |
+| CSS (sélecteurs, boîte, priorité) | ☐   | ☒   | ☐   | ☐   |
+| Grille Bootstrap                  | ☐   | ☐   | ☒   | ☐   |
+| Tests responsive                  | ☐   | ☐   | ☐   | ☒   |
 
 ---
 
